@@ -1,0 +1,112 @@
+/*
+Professional CV Styling
+Signature: ACL
+*/
+
+body{
+font-family:'Poppins',sans-serif;
+margin:0;
+background:#0f172a;
+color:white;
+line-height:1.6;
+}
+
+.hero{
+text-align:center;
+padding:80px 20px;
+background:linear-gradient(135deg,#2563eb,#9333ea,#06b6d4);
+}
+
+h1{
+font-size:3rem;
+margin-bottom:10px;
+}
+
+.role{
+font-size:1.2rem;
+opacity:0.9;
+}
+
+.buttons{
+margin-top:25px;
+}
+
+.btn{
+text-decoration:none;
+padding:12px 20px;
+margin:6px;
+border-radius:8px;
+background:white;
+color:#111;
+font-weight:500;
+transition:0.3s;
+display:inline-block;
+}
+
+.btn:hover{
+transform:scale(1.07);
+}
+
+.primary{
+background:#22c55e;
+color:white;
+font-weight:bold;
+}
+
+section{
+max-width:900px;
+margin:auto;
+padding:40px 20px;
+}
+
+h2{
+color:#60a5fa;
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+list-style:none;
+padding:0;
+}
+
+.skills li{
+background:#1e293b;
+padding:10px 15px;
+border-radius:6px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+margin:15px 0;
+border-radius:10px;
+box-shadow:0 0 15px rgba(0,0,0,0.4);
+}
+
+.card a{
+color:#38bdf8;
+text-decoration:none;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+h1{
+font-size:2rem;
+}
+
+.buttons{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+}
